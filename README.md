@@ -19,6 +19,9 @@ Models and animations can be changed, you're free to upload your own version of 
 
 ---
 
+> [!CAUTION]
+> This package is outdated and is no longer receiving updates or support! If you wish to use make your own follower, use the [VRLabs Follower](https://github.com/VRLabs/Follower).
+
 ## Installation and customization
 
 [Video guide](https://youtu.be/dRy1cG9nCTo)
@@ -58,7 +61,7 @@ Material optimization and atlasing:
 
 ## Support
 
-If you encounter any problems or need help with the package dont hesitate to shoot me a message on Discord: hfcRed
+While I no longer offer support for this package, you can still reach me on Discord under the username ``hfcRed`` for related questions.
 
 ## License
 
